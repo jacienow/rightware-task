@@ -1,0 +1,3 @@
+F:\Dev\rightware-task\RightWareTestTask.Tests\Test Automation Assignment\ToggleButton\Application Player\Toggle button.exe
+F:\Dev\rightware-task\RightWareTestTask.Tests\Test Automation Assignment\ToggleButton_NoStart\Application Player\Toggle button.exe
+F:\Dev\rightware-task\RightWareTestTask.Tests\Test Automation Assignment\ToggleButton_WrongBehavior\Application Player\Toggle button.exe
